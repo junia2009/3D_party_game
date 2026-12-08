@@ -10,7 +10,7 @@
 // 版はファイルの中身から作るので、1つでも変われば sw.js が変わり、ブラウザが入れなおす。
 
 // <precache>
-const VERSION = '6566c983d003';
+const VERSION = '84ee29979bc5';
 const PRECACHE = [
   "./",
   "./assets/thumbs/bowl.jpg",
